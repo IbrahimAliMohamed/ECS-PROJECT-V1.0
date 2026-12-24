@@ -1,0 +1,7 @@
+# this is there to ignore everything , this method is easier to catch than list method
+*
+# i dont want to ignore the source code , dockerfile needs it to run
+!app
+# the old gatus which we also want to ignore , its the exception to the exception
+app/gatus
+
